@@ -7,7 +7,7 @@ from openai import OpenAI
 # Initialize OpenAI client
 client = OpenAI(
     base_url="https://openrouter.ai/api/v1",
-    api_key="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",
+    api_key="...",
 )
 
 model="anthropic/claude-3.5-haiku"
